@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>紫禁寻卿 · 英雄救公主</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="frame">
+    <canvas id="game" width="480" height="270"></canvas>
+
+    <div id="hud" class="hidden">
+      <div class="hud-top">
+        <div id="hearts" class="hearts"></div>
+        <div class="hud-mid">
+          <div id="chapter">第一章 · 紫禁城</div>
+          <div id="objective">集齐三枚凤钗碎片</div>
+        </div>
+        <div class="hud-right">
+          <img id="shardIcon" src="assets/prop_shard_0.png" alt="">
+          <span id="shards">0 / 3</span>
+        </div>
+      </div>
+      <div class="hud-bottom">
+        <span class="k">A</span><span class="k">D</span> 移动
+        <span class="k">空格</span> 跳跃
+        <span class="k">J</span> 挥剑
+        <span class="k">M</span> 静音
+      </div>
+    </div>
+
+    <div id="toast"></div>
+
+    <div id="screen" class="screen">
+      <div class="panel">
+        <p class="eyebrow">故宫 · 天坛 <span>像素横版</span></p>
+        <h1>紫禁寻卿</h1>
+        <p class="sub">英 雄 救 晶 晶 姐</p>
+        <p class="story">日头偏西，紫禁城的影子拉得很长。<br>
+          晶晶姐的凤钗碎在丹陛上，人已被掳往天坛祈年殿。<br>
+          你拾起残片，穿过宫门，一路向北。</p>
+        <button id="startBtn">开 始 闯 宫</button>
+        <p class="keys">A / D 移动 · 空格 跳跃 · J 挥剑 · M 静音</p>
+      </div>
+      <img class="portrait hero" src="assets/hero_portrait.png" alt="">
+    </div>
+
+    <div id="ending" class="screen hidden">
+      <img class="portrait princess" src="assets/princess_portrait.png" alt="">
+      <div class="panel end-panel">
+        <p class="eyebrow">终 章</p>
+        <h2>凤钗重圆</h2>
+        <p class="story">祈年殿的门在你面前打开，暮光落在晶晶姐的凤冠上。<br>
+          “傻子……你真的追到这里来了。”<br>
+          她把三枚残片合拢，凤钗在掌心重新亮起。</p>
+        <p class="credit">凤钗归位 · 晶晶姐，回家了</p>
+        <button id="againBtn">再 走 一 遍</button>
+      </div>
+    </div>
+
+    <div id="touchPad">
+      <button data-touch="left" class="tbtn">◀</button>
+      <button data-touch="right" class="tbtn">▶</button>
+      <div class="spacer"></div>
+      <button data-touch="attack" class="tbtn atk">剑</button>
+      <button data-touch="jump" class="tbtn jump">跃</button>
+    </div>
+  </div>
+</div>
+<script src="js/bg.js" defer></script>
+<script src="js/game.js" defer></script>
+</body>
+</html>

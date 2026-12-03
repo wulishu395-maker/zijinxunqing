@@ -1,0 +1,17 @@
+# 开发中间产物（不进仓库，也不进 Pages）
+.chrome-profile/
+shots/
+generated-images/
+dist/
+*.bak.js
+
+# 未被引用的原始立绘 / 调试截图
+assets/_hp_check.png
+assets/_hp_face.png
+assets/princess.png
+assets/中国*.png
+assets/把这张自拍*.png
+
+# 系统文件
+Thumbs.db
+.DS_Store
